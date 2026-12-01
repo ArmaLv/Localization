@@ -36,10 +36,10 @@ label, and a live language switch at runtime.
 at the repo root, so **no `?path=` is needed**:
 
 ```
-https://github.com/ArmaLv/<repo>.git
+https://github.com/ArmaLv/Localization.git
 ```
 
-To pin a version, append a tag: `https://github.com/ArmaLv/<repo>.git#v0.1.0`.
+To pin a version, append a tag: `https://github.com/ArmaLv/Localization.git#v0.1.0`.
 
 ### B) Manual
 

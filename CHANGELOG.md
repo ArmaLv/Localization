@@ -33,5 +33,3 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - LTR languages only; right-to-left (Arabic/Hebrew) shaping is not handled.
 - Font glyph coverage is the project's responsibility - missing glyphs fall back to TMP sub-meshes.
 - Placeholder numbers use the invariant culture; locale-aware number/date formatting is planned.
-
-[0.1.0]: https://github.com/ArmaLv/Localization/releases/tag/v0.1.0 (Guessing)
