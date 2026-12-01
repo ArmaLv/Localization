@@ -1,4 +1,4 @@
-# Armalv Localization
+# Localization
 
 Lightweight, **CSV-based** localization for Unity. No addressables, no custom binary database, no
 editor setup wizard - a plain file you can diff in git and hand to a translator, one component on a
