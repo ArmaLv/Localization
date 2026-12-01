@@ -1,0 +1,25 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office lock / temp files (while authoring CSVs or .xlsx)
+.~lock.*#
+~$*
+*.tmp
+
+# IDEs
+.vs/
+.idea/
+.vscode/
+
+# Unity-generated (only relevant if this package folder is opened as a standalone project)
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+*.csproj
+*.sln

@@ -1,0 +1,20 @@
+{
+    "name": "Armalv.Localization.Editor",
+    "rootNamespace": "Armalv.Localization.Editor",
+    "references": [
+        "Armalv.Localization",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,19 @@
+{
+  "name": "com.armalv.localization",
+  "version": "0.1.0",
+  "displayName": "Armalv Localization",
+  "description": "Lightweight, CSV-based localization for Unity. Plain-file source of truth, one-component setup, live language switching, named placeholders, and CLDR pluralization. LTR languages (v1).",
+  "unity": "6000.3",
+  "keywords": [
+    "localization",
+    "translation",
+    "i18n",
+    "l10n",
+    "csv"
+  ],
+  "author": {
+    "name": "Armalv",
+    "email": "aarmandsaa@gmail.com"
+  },
+  "license": "MIT"
+}
